@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Akash Savanta Mali | Computer Engineer & Proud Pomegranate Farmer</title>
+  <meta name="description" content="Read the inspiring journey of Akash Savanta Mali, a B.Tech Computer Science graduate (CGPA 9.2+) who rejected corporate IT jobs in Pune to lead a modern organic pomegranate farming revolution in Gaudwadi.">
+  <meta name="keywords" content="Akash Savanta Mali, Akash Mali Gaudwadi, Dalibache Gav, Pomegranate Farmer, D.Y. Patil College Pune, Shivaji Polytechnic Sangola, Vidyaniketan Gaudwadi, Nokari peksha Sheti mothi, Indian Youth Farmer">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akash Savanta Mali | Proud Farmer">
+  <meta property="og:description" content="Farming is greater than a job! Read the motivational struggle and education timeline of Computer Science B.Tech Engineer Akash Mali.">
+  <meta property="og:image" content="assets/images/hero_bg.png">
+  
+  <!-- Favicon (SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Core CSS Design Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Static Data Repository -->
+  <script src="js/data.js?v=1.5"></script>
+  
+  <!-- Interactive Scripts -->
+  <script src="js/app.js?v=1.5" defer></script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== -->
+  <nav class="navbar" id="site-navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="nav-logo" aria-label="Akash Savanta Mali Home">
+        <div class="logo-icon">A</div>
+        <div class="logo-text">
+          <span class="logo-title">Akash Mali</span>
+          <span class="logo-sub">Proud Farmer</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active" id="link-home"><i class="fas fa-home"></i> Home & Gallery</a></li>
+        <li><a href="#history" class="nav-link" id="link-history"><i class="fas fa-route"></i> Struggle & Journey</a></li>
+        <li><a href="#admin" class="nav-link" id="link-admin"><i class="fas fa-envelope-open-text"></i> Contact Hub</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <!-- Theme Toggle Switch -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+      
+      <!-- Mobile hamburger toggle button -->
+      <button class="hamburger" id="nav-hamburger" aria-label="Open Mobile Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       MAIN VIEWPORT SHELL
+       ========================================================================== -->
+  <main>
+    
+    <!-- ==========================================================================
+         HOME SECTION (#home) - Includes Hero, Intro, Passion & Integrated Gallery
+         ========================================================================== -->
+    <section class="page-section active" id="home">
+      
+      <!-- 1. Cinematic Hero Section -->
+      <div class="hero">
+        <div class="hero-content">
+          <span class="hero-tag"><i class="fas fa-check-circle"></i> 28K Instagram Family</span>
+          <h1 class="hero-title">Akash Savanta Mali</h1>
+          <p class="hero-subtitle">Educated Engineer | Proud Farmer | Youth Inspiration</p>
+          
+          <!-- Emotional Slogan Callout -->
+          <div class="hero-quote-card" style="margin: 20px auto 30px auto; background: rgba(0, 0, 0, 0.4); border-left: 5px solid var(--primary-saffron); display: inline-block; padding: 14px 28px; border-radius: var(--radius-sm); backdrop-filter: blur(8px);">
+            <p style="font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: 0.5px; color: #FFFFFF; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">
+              "Farming is greater than a job."
+            </p>
+            <p style="font-size: 0.8rem; opacity: 0.85; margin-top: 4px; text-transform: uppercase; letter-spacing: 1px;">
+              - No job is greater than farming
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://www.instagram.com/dalimbache_gav_gaudwadi?igsh=MTlmcmtvNGRqejR0bQ==" target="_blank" class="btn hero-btn-insta" style="width: 100%; max-width: 320px;">
+              <i class="fab fa-instagram"></i> Follow on Instagram (28K Fam)
+            </a>
+          </div>
+          
+          <!-- Scroll Down Indicator -->
+          <div style="margin-top: 50px; animation: bounce 2s infinite;">
+            <a href="#about-akash" style="color: #FFFFFF; font-size: 1.6rem;"><i class="fas fa-chevron-down"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statistics Counters Block -->
+      <div class="container stats-bar" id="about-akash">
+        <div class="stats-grid" id="stats-grid">
+          <!-- Populated Dynamically from data.js -->
+        </div>
+      </div>
+
+      <!-- 2. About Akash Mali Section -->
+      <div class="container" style="margin-bottom: 80px;">
+        <div class="intro-grid">
+          <div class="intro-text-wrapper">
+            <span class="section-subtitle">Proud Profile</span>
+            <h2 class="section-title">An Educated Role Model for the Youth</h2>
+            <p class="intro-highlight intro-tagline"></p>
+            <p class="intro-desc-short"></p>
+            <p class="intro-desc-long"></p>
+            <div>
+              <a href="#history" class="btn btn-primary" id="intro-timeline-btn">
+                <i class="fas fa-route"></i> Read Struggle & Biography
+              </a>
+            </div>
+          </div>
+          
+          <div class="intro-image-wrapper">
+            <img src="assets/images/akash_mali_profile.png?v=1.3" alt="Akash Savanta Mali Profile">
+            <div class="intro-image-overlay">
+              <h3 class="intro-overlay-title">Akash Savanta Mali's Farm</h3>
+              <p style="font-size: 0.85rem; opacity: 0.9;">High-tech pomegranate cultivation in Gaudwadi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Farming Passion Section -->
+      <div class="shops-section" style="background: var(--bg-surface); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+          <div class="intro-grid" style="grid-template-columns: 0.9fr 1.1fr; gap: 48px;">
+            <div class="intro-image-wrapper" style="box-shadow: var(--shadow-lg);">
+              <img src="assets/images/pomegranate_box.jpg?v=1.3" alt="Akash Organic Farm Produce" style="height: 380px;">
+              <div class="intro-image-overlay" style="background: linear-gradient(to top, rgba(46, 125, 50, 0.9), transparent);">
+                <h3 class="intro-overlay-title">"Serving the Soil is True Patriotism"</h3>
+                <p style="font-size: 0.85rem; opacity: 0.9;">Education is important, but never forget your roots.</p>
+              </div>
+            </div>
+            
+            <div class="intro-text-wrapper" style="justify-content: center;">
+              <span class="section-subtitle">Soil Connection</span>
+              <h2 class="section-title">Combining Computer Science with Agriculture!</h2>
+              <p style="font-size: 1.05rem; line-height: 1.7; color: var(--text-muted);">
+                Instead of working inside air-conditioned corporate IT offices in Pune, Akash chose to apply his analytical knowledge directly to his family orchards. By deploying digital drip irrigation models, soil moisture sensors, and bio-organic compost formulations, he transitioned traditional farming into a highly sustainable and scientific enterprise.
+              </p>
+              
+              <div class="testimonial-card" style="margin-top: 15px; padding: 20px; border-left: 4px solid var(--primary-green);">
+                <p style="font-style: italic; font-size: 0.95rem; line-height: 1.5;">
+                  "Education is not meant for escaping our home villages or seeking cubicle jobs. Our agricultural land holds limitless gold; it only requires high-tech scientific knowledge, digital scaling, and hard work."
+                </p>
+                <strong style="display:block; margin-top:8px; font-size:0.8rem; color: var(--primary-saffron);">- Akash Savanta Mali</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Message to Youth (Motivational Banner Card) -->
+      <div class="container" style="margin: 80px auto;">
+        <div class="testimonial-card" style="padding: 48px; border-radius: var(--radius-lg); text-align: center; background: var(--gradient-card); border: 1px solid var(--border-color); box-shadow: var(--shadow-lg);">
+          <div style="font-size: 3rem; color: var(--primary-saffron); opacity: 0.3; margin-bottom: -15px;"><i class="fas fa-quote-left"></i></div>
+          <h2 style="font-size: 1.8rem; margin-bottom: 20px; color: var(--text-main);">Inspirational Message to Youth</h2>
+          <p style="font-family: 'Poppins', sans-serif; font-size: 1.25rem; font-weight: 600; line-height: 1.8; color: var(--primary-green); max-width: 900px; margin: 0 auto 24px auto;">
+            “Today, millions of students run behind corporate jobs in crowded cities after completing their education. But agriculture is our real identity, our roots, and our pride. We must use our modern technical education to improve farming systems and uplift our home villages.”
+          </p>
+          <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+            <a href="https://wa.me/917620170686?text=Hi%20Akash,%20your%20journey%20is%20highly%20inspirational!" target="_blank" class="btn btn-secondary whatsapp-btn" style="background: #25d366; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">
+              <i class="fab fa-whatsapp"></i> Chat with Akash (WhatsApp Message)
+            </a>
+            <a href="#history" class="btn btn-outline">
+              <i class="fas fa-scroll"></i> Read Struggle Timeline
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Instagram Promotion Block -->
+      <div class="shops-section" style="background: var(--bg-canvas); border-bottom: none;">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Digital Community</span>
+            <h2 class="section-title">28K+ Instagram Followers</h2>
+          </div>
+          
+          <div class="admin-goal-card" style="max-width: 800px; margin: -20px auto 40px auto; text-align: center; border-color: rgba(225, 48, 108, 0.3);">
+            <p style="font-size: 1rem; color: var(--text-muted); margin-bottom: 16px;">
+              Follow <strong>@dalimbache_gav_gaudwadi</strong> to get daily logs on organic pomegranate orchard planning, automated drip tips, and rustic village scenery!
+            </p>
+            <a href="https://www.instagram.com/dalimbache_gav_gaudwadi?igsh=MTlmcmtvNGRqejR0bQ==" target="_blank" class="btn hero-btn-insta">
+              <i class="fab fa-instagram"></i> Follow @dalimbache_gav_gaudwadi
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Gallery Section (Photos of Pomegranate, Farming & Nature) -->
+      <div class="shops-section" style="background: var(--bg-canvas); padding-top: 0;">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Visual Highlights</span>
+            <h2 class="section-title">Pomegranate & Nature Showcase</h2>
+          </div>
+
+          <!-- Dynamic Tabs -->
+          <nav class="gallery-nav" aria-label="Gallery Category Filter">
+            <button class="gallery-tab active" data-filter="all">All Photos</button>
+            <button class="gallery-tab" data-filter="pomegranate">Pomegranates</button>
+            <button class="gallery-tab" data-filter="farming">Modern Tech</button>
+          </nav>
+
+          <!-- Dynamic Photo Container -->
+          <div class="gallery-grid" id="gallery-grid" style="margin-top: 30px;">
+            <!-- Populated Dynamically from data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         JOURNEY & STRUGGLE SECTION (#history)
+         ========================================================================== -->
+    <section class="page-section" id="history">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Struggle, Education & Agriculture</span>
+          <h2 class="section-title">Akash Mali's Life Journey</h2>
+        </div>
+
+        <div class="history-intro">
+          <p>
+            Tracing Akash Savanta Mali's journey from a brilliant schoolboy in a small village to a highly ranked Computer Science Engineering graduate, and finally, a proud organic farmer pioneering agricultural drip systems in Gaudwadi. Explore his timeline milestones below!
+          </p>
+        </div>
+
+        <!-- Timeline Container (Vidyaniketan, Diploma, Pune B.Tech, Nokari vs Sheti, Modern Farming) -->
+        <div class="timeline-wrapper" id="timeline-wrapper">
+          <!-- Populated Dynamically from data.js -->
+        </div>
+
+        <!-- Emotion quote box -->
+        <div class="testimonial-card" style="max-width: 800px; margin: 60px auto 0 auto; text-align: center; border: 1px solid var(--border-color); border-top: 4px solid var(--primary-saffron); border-bottom: 4px solid var(--primary-green);">
+          <h3 style="color: var(--primary-saffron); font-size: 1.3rem; margin-bottom: 8px;"><i class="fas fa-seedling"></i> Farming Holds Limitless Dignity</h3>
+          <p style="font-style: italic; font-size: 1.05rem; line-height: 1.6;">
+            “For me, the binary numbers 0 and 1 in computer programming are as critical as the automated water drops of my drip irrigation network. Walking through my soil and inspecting export-quality pomegranates gives me 1,000 times more satisfaction than logging hours for a corporate paycheck.”
+            <br>
+            <strong style="display:block; margin-top:10px; color: var(--primary-green); font-style: normal; font-weight:700;">- Akash Savanta Mali (B.Tech Computer Science)</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT & LOCATION SECTION (#admin)
+         ========================================================================== -->
+    <section class="page-section" id="admin">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Inquiries & Connect</span>
+          <h2 class="section-title">Contact & Location Hub</h2>
+        </div>
+
+        <!-- Admin Profile Info Card -->
+        <div class="admin-card-wrapper">
+          <div class="admin-visual-card">
+            <div class="admin-photo-container">
+              <img id="admin-photo" src="" alt="Admin Photo">
+            </div>
+            <h3 class="admin-name" id="admin-name"></h3>
+            <span class="admin-title-tag" id="admin-title-tag"></span>
+            
+            <div class="admin-socials">
+              <a href="" target="_blank" class="admin-social-link insta" id="admin-insta-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="" target="_blank" class="admin-social-link" id="admin-fb-link" style="color: #1877f2;" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="" target="_blank" class="admin-social-link" id="admin-yt-link" style="color: #ff0000;" title="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="" class="admin-social-link" id="admin-mail-link" style="color: #ea4335;" title="Email"><i class="far fa-envelope"></i></a>
+              <a href="" class="admin-social-link" id="admin-phone-link" style="color: #34a853;" title="Phone"><i class="fas fa-phone-alt"></i></a>
+            </div>
+            
+            <!-- Quick WhatsApp -->
+            <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 10px;">
+              <a href="" target="_blank" class="btn btn-secondary whatsapp-btn" style="background: #25d366; width: 100%; font-size: 0.85rem;">
+                <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="admin-info-content">
+            <!-- Message from Akash -->
+            <div class="admin-message-bubble">
+              <h4 class="message-header"><i class="fas fa-quote-left"></i> Akash's Message</h4>
+              <p class="message-quote" id="admin-message"></p>
+            </div>
+
+            <!-- Vision and Mission Grid -->
+            <div class="admin-goals-grid">
+              <div class="admin-goal-card mission">
+                <h3><i class="fas fa-bullseye"></i> Mission</h3>
+                <p id="admin-mission" style="font-size: 0.85rem; line-height: 1.5;"></p>
+              </div>
+              <div class="admin-goal-card vision">
+                <h3><i class="fas fa-eye"></i> Vision</h3>
+                <p id="admin-vision" style="font-size: 0.85rem; line-height: 1.5;"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form & Google Map Block -->
+        <div class="contact-maps-section">
+          <!-- Front-end Form Panel -->
+          <div class="contact-form-side">
+            <h3 class="contact-form-title">Send a Message</h3>
+            <p class="contact-form-subtitle">Reach out for bulk pomegranate wholesale orders, organic farm consultations, or youth speaking events.</p>
+            
+            <div class="form-notification" id="form-notification"></div>
+            
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <input type="text" id="contact-name" class="form-input" placeholder=" " required>
+                <label for="contact-name" class="form-label">Full Name *</label>
+              </div>
+              
+              <div class="form-group">
+                <input type="tel" id="contact-phone" class="form-input" placeholder=" " required>
+                <label for="contact-phone" class="form-label">Phone Number *</label>
+              </div>
+              
+              <div class="form-group">
+                <textarea id="contact-message" class="form-input" placeholder=" " required></textarea>
+                <label for="contact-message" class="form-label">Your Message *</label>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Interactive Google Maps Frame for Gaudwadi -->
+          <div class="map-embed-side">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15224.288258385966!2d75.1412037!3d17.4562013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc6b9a896ffffff%3A0xe104323ec957f89!2sGaudwadi!5e0!3m2!1sen!2sin!4v1716301290384!5m2!1sen!2sin" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Gaudwadi Village Map Location">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       MEDIA LIGHTBOX OVERLAY
+       ========================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media Preview">
+    <div class="lightbox-content-wrapper">
+      <span class="lightbox-close" aria-label="Close Preview">&times;</span>
+      <img src="" alt="Lightbox Zoomed Media" class="lightbox-media">
+      <div class="lightbox-caption-box">
+        <h4 class="lightbox-title"></h4>
+        <p class="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Col 1: Branding & Intro -->
+      <div>
+        <a href="#home" class="logo" style="margin-bottom: 16px;">
+          <div class="logo-icon" style="background: var(--gradient-green);">A</div>
+          <div class="logo-text">
+            <span class="logo-title">Akash Mali</span>
+            <span class="logo-sub">Proud Farmer</span>
+          </div>
+        </a>
+        <p class="footer-desc">
+          After completing B.Tech CSE (CGPA 9.2+) from D. Y. Patil College Pune, Akash Savanta Mali chose to uplift rural farming, dedicating himself to modern, high-tech organic pomegranate cultivation in Gaudwadi.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/dalimbache_gav_gaudwadi?igsh=MTlmcmtvNGRqejR0bQ==" target="_blank" class="footer-social-link" style="color: #e1306c;" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/gaudwadi" target="_blank" class="footer-social-link" style="color: #1877f2;" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/gaudwadi" target="_blank" class="footer-social-link" style="color: #ff0000;" title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Col 2: Site Quick Directory Links -->
+      <div>
+        <h3 class="footer-title">Quick Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home" class="footer-link"><i class="fas fa-chevron-right" style="font-size: 0.75rem; margin-right: 6px;"></i> Home & Gallery</a></li>
+          <li><a href="#history" class="footer-link"><i class="fas fa-chevron-right" style="font-size: 0.75rem; margin-right: 6px;"></i> Struggle & Journey</a></li>
+          <li><a href="#admin" class="footer-link"><i class="fas fa-chevron-right" style="font-size: 0.75rem; margin-right: 6px;"></i> Contact Hub</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Contact & Info -->
+      <div>
+        <h3 class="footer-title">Contact Info</h3>
+        <div class="footer-contact-list">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Gaudwadi, Sangola Region, Solapur District, Maharashtra, India.</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <a href="" id="footer-phone-link"><span id="footer-phone"></span></a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="far fa-envelope"></i>
+            <a href="" id="footer-email-link"><span id="footer-email"></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright segment -->
+    <div class="container footer-bottom">
+      <p class="footer-copy" style="font-weight: 500;">
+        &copy; 2026 Proud Farmer Akash Savanta Mali. All Rights Reserved.
+      </p>
+      <div class="footer-credits">
+        <span style="font-weight: bold; background: var(--gradient-saffron-green); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+          "Proud Farmer from Gaudwadi | Farming is greater than a job! 🌾"
+        </span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
